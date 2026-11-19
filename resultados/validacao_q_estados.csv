@@ -18,8 +18,8 @@ tempo_irregular,0,0.9921698709507851,1400,q do motor
 tempo_irregular,2,0.9834952107224595,1302,q do motor
 tempo_irregular,1,1.0250010911465783,1298,q do motor
 reais,0,0.9356300271817819,180,q do motor
-reais,2,0.9892471317234438,171,q do motor
 reais,1,1.0932314971011832,144,q do motor
+reais,2,0.9892471317234438,171,q do motor
 random_walk,1,0.9945597901563568,1348,q médio da janela
 random_walk,2,0.9980091265210849,1394,q médio da janela
 random_walk,0,1.0080355170896973,1258,q médio da janela
@@ -38,9 +38,9 @@ consolidacao_rompimento,2,1.010046587533368,1338,q médio da janela
 tempo_irregular,1,1.0099569722696609,1255,q médio da janela
 tempo_irregular,0,0.9516287578910456,1399,q médio da janela
 tempo_irregular,2,1.040992100677565,1346,q médio da janela
-reais,0,0.9220202332696765,180,q médio da janela
-reais,1,0.9856059779646918,171,q médio da janela
 reais,2,1.1145676095798325,144,q médio da janela
+reais,1,0.9856059779646918,171,q médio da janela
+reais,0,0.9220202332696765,180,q médio da janela
 random_walk,1,1.0009351753351128,1386,q contínuo médio
 random_walk,2,1.0002229642598197,1386,q contínuo médio
 random_walk,0,0.9986928489588142,1228,q contínuo médio
@@ -59,6 +59,6 @@ consolidacao_rompimento,2,0.8537366013632832,1290,q contínuo médio
 tempo_irregular,2,0.967710307426516,1291,q contínuo médio
 tempo_irregular,1,0.9377613314454633,1319,q contínuo médio
 tempo_irregular,0,1.0890494941984186,1390,q contínuo médio
-reais,0,0.8909940126499581,173,q contínuo médio
 reais,1,1.002420286014878,176,q contínuo médio
 reais,2,1.1262470237872513,146,q contínuo médio
+reais,0,0.8909940126499581,173,q contínuo médio
