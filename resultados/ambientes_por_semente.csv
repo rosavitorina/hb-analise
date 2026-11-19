@@ -1,0 +1,451 @@
+ambiente,seed,alvo,features,modelo,acertos,n,acuracia
+random_walk,0,dir_h1,Chute constante,-,392,800,0.49
+random_walk,0,dir_h1,Tensegrity,boosting,417,800,0.52125
+random_walk,0,dir_h1,2 ultimos passos,logistica,401,800,0.50125
+random_walk,0,dir_h1,Classicas,logistica,404,800,0.505
+random_walk,0,dir_h1,Tensegrity + Classicas,logistica,412,800,0.515
+random_walk,0,dir_h10,Chute constante,-,404,800,0.505
+random_walk,0,dir_h10,Tensegrity,boosting,408,800,0.51
+random_walk,0,dir_h10,2 ultimos passos,logistica,404,800,0.505
+random_walk,0,dir_h10,Classicas,logistica,414,800,0.5175
+random_walk,0,dir_h10,Tensegrity + Classicas,boosting,393,800,0.49125
+random_walk,0,vol_h10,Chute constante,-,393,800,0.49125
+random_walk,0,vol_h10,Tensegrity,logistica,415,800,0.51875
+random_walk,0,vol_h10,2 ultimos passos,logistica,394,800,0.4925
+random_walk,0,vol_h10,Classicas,logistica,389,800,0.48625
+random_walk,0,vol_h10,Tensegrity + Classicas,logistica,393,800,0.49125
+random_walk,1,dir_h1,Chute constante,-,396,800,0.495
+random_walk,1,dir_h1,Tensegrity,boosting,398,800,0.4975
+random_walk,1,dir_h1,2 ultimos passos,logistica,397,800,0.49625
+random_walk,1,dir_h1,Classicas,logistica,401,800,0.50125
+random_walk,1,dir_h1,Tensegrity + Classicas,boosting,394,800,0.4925
+random_walk,1,dir_h10,Chute constante,-,405,800,0.50625
+random_walk,1,dir_h10,Tensegrity,logistica,393,800,0.49125
+random_walk,1,dir_h10,2 ultimos passos,logistica,401,800,0.50125
+random_walk,1,dir_h10,Classicas,boosting,392,800,0.49
+random_walk,1,dir_h10,Tensegrity + Classicas,boosting,394,800,0.4925
+random_walk,1,vol_h10,Chute constante,-,382,800,0.4775
+random_walk,1,vol_h10,Tensegrity,boosting,395,800,0.49375
+random_walk,1,vol_h10,2 ultimos passos,boosting,420,800,0.525
+random_walk,1,vol_h10,Classicas,boosting,399,800,0.49875
+random_walk,1,vol_h10,Tensegrity + Classicas,boosting,391,800,0.48875
+random_walk,2,dir_h1,Chute constante,-,414,800,0.5175
+random_walk,2,dir_h1,Tensegrity,logistica,420,800,0.525
+random_walk,2,dir_h1,2 ultimos passos,logistica,390,800,0.4875
+random_walk,2,dir_h1,Classicas,boosting,418,800,0.5225
+random_walk,2,dir_h1,Tensegrity + Classicas,logistica,429,800,0.53625
+random_walk,2,dir_h10,Chute constante,-,432,800,0.54
+random_walk,2,dir_h10,Tensegrity,boosting,377,800,0.47125
+random_walk,2,dir_h10,2 ultimos passos,boosting,394,800,0.4925
+random_walk,2,dir_h10,Classicas,logistica,391,800,0.48875
+random_walk,2,dir_h10,Tensegrity + Classicas,logistica,404,800,0.505
+random_walk,2,vol_h10,Chute constante,-,390,800,0.4875
+random_walk,2,vol_h10,Tensegrity,boosting,404,800,0.505
+random_walk,2,vol_h10,2 ultimos passos,logistica,403,800,0.50375
+random_walk,2,vol_h10,Classicas,boosting,382,800,0.4775
+random_walk,2,vol_h10,Tensegrity + Classicas,boosting,380,800,0.475
+random_walk,3,dir_h1,Chute constante,-,374,800,0.4675
+random_walk,3,dir_h1,Tensegrity,logistica,404,800,0.505
+random_walk,3,dir_h1,2 ultimos passos,logistica,404,800,0.505
+random_walk,3,dir_h1,Classicas,boosting,405,800,0.50625
+random_walk,3,dir_h1,Tensegrity + Classicas,logistica,394,800,0.4925
+random_walk,3,dir_h10,Chute constante,-,405,800,0.50625
+random_walk,3,dir_h10,Tensegrity,logistica,387,800,0.48375
+random_walk,3,dir_h10,2 ultimos passos,boosting,392,800,0.49
+random_walk,3,dir_h10,Classicas,boosting,428,800,0.535
+random_walk,3,dir_h10,Tensegrity + Classicas,boosting,417,800,0.52125
+random_walk,3,vol_h10,Chute constante,-,406,800,0.5075
+random_walk,3,vol_h10,Tensegrity,logistica,387,800,0.48375
+random_walk,3,vol_h10,2 ultimos passos,logistica,390,800,0.4875
+random_walk,3,vol_h10,Classicas,boosting,410,800,0.5125
+random_walk,3,vol_h10,Tensegrity + Classicas,boosting,407,800,0.50875
+random_walk,4,dir_h1,Chute constante,-,397,800,0.49625
+random_walk,4,dir_h1,Tensegrity,logistica,379,800,0.47375
+random_walk,4,dir_h1,2 ultimos passos,boosting,386,800,0.4825
+random_walk,4,dir_h1,Classicas,logistica,388,800,0.485
+random_walk,4,dir_h1,Tensegrity + Classicas,boosting,407,800,0.50875
+random_walk,4,dir_h10,Chute constante,-,385,800,0.48125
+random_walk,4,dir_h10,Tensegrity,logistica,399,800,0.49875
+random_walk,4,dir_h10,2 ultimos passos,boosting,397,800,0.49625
+random_walk,4,dir_h10,Classicas,boosting,440,800,0.55
+random_walk,4,dir_h10,Tensegrity + Classicas,logistica,427,800,0.53375
+random_walk,4,vol_h10,Chute constante,-,367,800,0.45875
+random_walk,4,vol_h10,Tensegrity,logistica,402,800,0.5025
+random_walk,4,vol_h10,2 ultimos passos,logistica,386,800,0.4825
+random_walk,4,vol_h10,Classicas,boosting,409,800,0.51125
+random_walk,4,vol_h10,Tensegrity + Classicas,logistica,386,800,0.4825
+momentum_ar,0,dir_h1,Chute constante,-,394,800,0.4925
+momentum_ar,0,dir_h1,Tensegrity,logistica,438,800,0.5475
+momentum_ar,0,dir_h1,2 ultimos passos,logistica,447,800,0.55875
+momentum_ar,0,dir_h1,Classicas,logistica,429,800,0.53625
+momentum_ar,0,dir_h1,Tensegrity + Classicas,logistica,422,800,0.5275
+momentum_ar,0,dir_h10,Chute constante,-,409,800,0.51125
+momentum_ar,0,dir_h10,Tensegrity,boosting,380,800,0.475
+momentum_ar,0,dir_h10,2 ultimos passos,logistica,401,800,0.50125
+momentum_ar,0,dir_h10,Classicas,boosting,380,800,0.475
+momentum_ar,0,dir_h10,Tensegrity + Classicas,boosting,377,800,0.47125
+momentum_ar,0,vol_h10,Chute constante,-,415,800,0.51875
+momentum_ar,0,vol_h10,Tensegrity,boosting,382,800,0.4775
+momentum_ar,0,vol_h10,2 ultimos passos,boosting,388,800,0.485
+momentum_ar,0,vol_h10,Classicas,boosting,410,800,0.5125
+momentum_ar,0,vol_h10,Tensegrity + Classicas,boosting,399,800,0.49875
+momentum_ar,1,dir_h1,Chute constante,-,433,800,0.54125
+momentum_ar,1,dir_h1,Tensegrity,logistica,441,800,0.55125
+momentum_ar,1,dir_h1,2 ultimos passos,logistica,436,800,0.545
+momentum_ar,1,dir_h1,Classicas,logistica,432,800,0.54
+momentum_ar,1,dir_h1,Tensegrity + Classicas,logistica,438,800,0.5475
+momentum_ar,1,dir_h10,Chute constante,-,413,800,0.51625
+momentum_ar,1,dir_h10,Tensegrity,logistica,411,800,0.51375
+momentum_ar,1,dir_h10,2 ultimos passos,boosting,407,800,0.50875
+momentum_ar,1,dir_h10,Classicas,boosting,382,800,0.4775
+momentum_ar,1,dir_h10,Tensegrity + Classicas,boosting,402,800,0.5025
+momentum_ar,1,vol_h10,Chute constante,-,394,800,0.4925
+momentum_ar,1,vol_h10,Tensegrity,logistica,397,800,0.49625
+momentum_ar,1,vol_h10,2 ultimos passos,boosting,378,800,0.4725
+momentum_ar,1,vol_h10,Classicas,logistica,395,800,0.49375
+momentum_ar,1,vol_h10,Tensegrity + Classicas,boosting,410,800,0.5125
+momentum_ar,2,dir_h1,Chute constante,-,397,800,0.49625
+momentum_ar,2,dir_h1,Tensegrity,boosting,413,800,0.51625
+momentum_ar,2,dir_h1,2 ultimos passos,logistica,436,800,0.545
+momentum_ar,2,dir_h1,Classicas,boosting,385,800,0.48125
+momentum_ar,2,dir_h1,Tensegrity + Classicas,boosting,408,800,0.51
+momentum_ar,2,dir_h10,Chute constante,-,389,800,0.48625
+momentum_ar,2,dir_h10,Tensegrity,logistica,417,800,0.52125
+momentum_ar,2,dir_h10,2 ultimos passos,boosting,383,800,0.47875
+momentum_ar,2,dir_h10,Classicas,logistica,385,800,0.48125
+momentum_ar,2,dir_h10,Tensegrity + Classicas,logistica,401,800,0.50125
+momentum_ar,2,vol_h10,Chute constante,-,414,800,0.5175
+momentum_ar,2,vol_h10,Tensegrity,logistica,435,800,0.54375
+momentum_ar,2,vol_h10,2 ultimos passos,logistica,415,800,0.51875
+momentum_ar,2,vol_h10,Classicas,boosting,374,800,0.4675
+momentum_ar,2,vol_h10,Tensegrity + Classicas,boosting,394,800,0.4925
+momentum_ar,3,dir_h1,Chute constante,-,392,800,0.49
+momentum_ar,3,dir_h1,Tensegrity,logistica,464,800,0.58
+momentum_ar,3,dir_h1,2 ultimos passos,logistica,469,800,0.58625
+momentum_ar,3,dir_h1,Classicas,logistica,469,800,0.58625
+momentum_ar,3,dir_h1,Tensegrity + Classicas,logistica,465,800,0.58125
+momentum_ar,3,dir_h10,Chute constante,-,403,800,0.50375
+momentum_ar,3,dir_h10,Tensegrity,logistica,389,800,0.48625
+momentum_ar,3,dir_h10,2 ultimos passos,boosting,412,800,0.515
+momentum_ar,3,dir_h10,Classicas,boosting,415,800,0.51875
+momentum_ar,3,dir_h10,Tensegrity + Classicas,logistica,398,800,0.4975
+momentum_ar,3,vol_h10,Chute constante,-,400,800,0.5
+momentum_ar,3,vol_h10,Tensegrity,logistica,373,800,0.46625
+momentum_ar,3,vol_h10,2 ultimos passos,boosting,392,800,0.49
+momentum_ar,3,vol_h10,Classicas,logistica,413,800,0.51625
+momentum_ar,3,vol_h10,Tensegrity + Classicas,boosting,416,800,0.52
+momentum_ar,4,dir_h1,Chute constante,-,400,800,0.5
+momentum_ar,4,dir_h1,Tensegrity,logistica,417,800,0.52125
+momentum_ar,4,dir_h1,2 ultimos passos,logistica,425,800,0.53125
+momentum_ar,4,dir_h1,Classicas,logistica,427,800,0.53375
+momentum_ar,4,dir_h1,Tensegrity + Classicas,logistica,430,800,0.5375
+momentum_ar,4,dir_h10,Chute constante,-,369,800,0.46125
+momentum_ar,4,dir_h10,Tensegrity,logistica,415,800,0.51875
+momentum_ar,4,dir_h10,2 ultimos passos,logistica,401,800,0.50125
+momentum_ar,4,dir_h10,Classicas,logistica,377,800,0.47125
+momentum_ar,4,dir_h10,Tensegrity + Classicas,logistica,381,800,0.47625
+momentum_ar,4,vol_h10,Chute constante,-,397,800,0.49625
+momentum_ar,4,vol_h10,Tensegrity,logistica,390,800,0.4875
+momentum_ar,4,vol_h10,2 ultimos passos,logistica,397,800,0.49625
+momentum_ar,4,vol_h10,Classicas,boosting,394,800,0.4925
+momentum_ar,4,vol_h10,Tensegrity + Classicas,boosting,394,800,0.4925
+reversao_ar,0,dir_h1,Chute constante,-,436,800,0.545
+reversao_ar,0,dir_h1,Tensegrity,logistica,443,800,0.55375
+reversao_ar,0,dir_h1,2 ultimos passos,logistica,437,800,0.54625
+reversao_ar,0,dir_h1,Classicas,logistica,435,800,0.54375
+reversao_ar,0,dir_h1,Tensegrity + Classicas,logistica,437,800,0.54625
+reversao_ar,0,dir_h10,Chute constante,-,409,800,0.51125
+reversao_ar,0,dir_h10,Tensegrity,logistica,404,800,0.505
+reversao_ar,0,dir_h10,2 ultimos passos,logistica,429,800,0.53625
+reversao_ar,0,dir_h10,Classicas,logistica,411,800,0.51375
+reversao_ar,0,dir_h10,Tensegrity + Classicas,logistica,398,800,0.4975
+reversao_ar,0,vol_h10,Chute constante,-,420,800,0.525
+reversao_ar,0,vol_h10,Tensegrity,boosting,397,800,0.49625
+reversao_ar,0,vol_h10,2 ultimos passos,logistica,404,800,0.505
+reversao_ar,0,vol_h10,Classicas,logistica,411,800,0.51375
+reversao_ar,0,vol_h10,Tensegrity + Classicas,boosting,398,800,0.4975
+reversao_ar,1,dir_h1,Chute constante,-,387,800,0.48375
+reversao_ar,1,dir_h1,Tensegrity,logistica,445,800,0.55625
+reversao_ar,1,dir_h1,2 ultimos passos,logistica,449,800,0.56125
+reversao_ar,1,dir_h1,Classicas,logistica,447,800,0.55875
+reversao_ar,1,dir_h1,Tensegrity + Classicas,logistica,441,800,0.55125
+reversao_ar,1,dir_h10,Chute constante,-,451,800,0.56375
+reversao_ar,1,dir_h10,Tensegrity,logistica,423,800,0.52875
+reversao_ar,1,dir_h10,2 ultimos passos,logistica,415,800,0.51875
+reversao_ar,1,dir_h10,Classicas,logistica,400,800,0.5
+reversao_ar,1,dir_h10,Tensegrity + Classicas,boosting,391,800,0.48875
+reversao_ar,1,vol_h10,Chute constante,-,432,800,0.54
+reversao_ar,1,vol_h10,Tensegrity,logistica,393,800,0.49125
+reversao_ar,1,vol_h10,2 ultimos passos,boosting,402,800,0.5025
+reversao_ar,1,vol_h10,Classicas,logistica,406,800,0.5075
+reversao_ar,1,vol_h10,Tensegrity + Classicas,logistica,416,800,0.52
+reversao_ar,2,dir_h1,Chute constante,-,385,800,0.48125
+reversao_ar,2,dir_h1,Tensegrity,logistica,425,800,0.53125
+reversao_ar,2,dir_h1,2 ultimos passos,logistica,419,800,0.52375
+reversao_ar,2,dir_h1,Classicas,logistica,421,800,0.52625
+reversao_ar,2,dir_h1,Tensegrity + Classicas,logistica,426,800,0.5325
+reversao_ar,2,dir_h10,Chute constante,-,379,800,0.47375
+reversao_ar,2,dir_h10,Tensegrity,logistica,400,800,0.5
+reversao_ar,2,dir_h10,2 ultimos passos,logistica,388,800,0.485
+reversao_ar,2,dir_h10,Classicas,logistica,396,800,0.495
+reversao_ar,2,dir_h10,Tensegrity + Classicas,boosting,394,800,0.4925
+reversao_ar,2,vol_h10,Chute constante,-,402,800,0.5025
+reversao_ar,2,vol_h10,Tensegrity,logistica,416,800,0.52
+reversao_ar,2,vol_h10,2 ultimos passos,logistica,409,800,0.51125
+reversao_ar,2,vol_h10,Classicas,boosting,410,800,0.5125
+reversao_ar,2,vol_h10,Tensegrity + Classicas,logistica,388,800,0.485
+reversao_ar,3,dir_h1,Chute constante,-,398,800,0.4975
+reversao_ar,3,dir_h1,Tensegrity,logistica,453,800,0.56625
+reversao_ar,3,dir_h1,2 ultimos passos,logistica,447,800,0.55875
+reversao_ar,3,dir_h1,Classicas,logistica,452,800,0.565
+reversao_ar,3,dir_h1,Tensegrity + Classicas,logistica,444,800,0.555
+reversao_ar,3,dir_h10,Chute constante,-,404,800,0.505
+reversao_ar,3,dir_h10,Tensegrity,logistica,383,800,0.47875
+reversao_ar,3,dir_h10,2 ultimos passos,logistica,396,800,0.495
+reversao_ar,3,dir_h10,Classicas,logistica,390,800,0.4875
+reversao_ar,3,dir_h10,Tensegrity + Classicas,logistica,384,800,0.48
+reversao_ar,3,vol_h10,Chute constante,-,408,800,0.51
+reversao_ar,3,vol_h10,Tensegrity,logistica,393,800,0.49125
+reversao_ar,3,vol_h10,2 ultimos passos,logistica,405,800,0.50625
+reversao_ar,3,vol_h10,Classicas,logistica,421,800,0.52625
+reversao_ar,3,vol_h10,Tensegrity + Classicas,logistica,412,800,0.515
+reversao_ar,4,dir_h1,Chute constante,-,385,800,0.48125
+reversao_ar,4,dir_h1,Tensegrity,logistica,434,800,0.5425
+reversao_ar,4,dir_h1,2 ultimos passos,logistica,444,800,0.555
+reversao_ar,4,dir_h1,Classicas,logistica,462,800,0.5775
+reversao_ar,4,dir_h1,Tensegrity + Classicas,logistica,438,800,0.5475
+reversao_ar,4,dir_h10,Chute constante,-,405,800,0.50625
+reversao_ar,4,dir_h10,Tensegrity,boosting,421,800,0.52625
+reversao_ar,4,dir_h10,2 ultimos passos,boosting,397,800,0.49625
+reversao_ar,4,dir_h10,Classicas,logistica,409,800,0.51125
+reversao_ar,4,dir_h10,Tensegrity + Classicas,boosting,415,800,0.51875
+reversao_ar,4,vol_h10,Chute constante,-,355,800,0.44375
+reversao_ar,4,vol_h10,Tensegrity,boosting,394,800,0.4925
+reversao_ar,4,vol_h10,2 ultimos passos,logistica,382,800,0.4775
+reversao_ar,4,vol_h10,Classicas,boosting,416,800,0.52
+reversao_ar,4,vol_h10,Tensegrity + Classicas,boosting,409,800,0.51125
+garch,0,dir_h1,Chute constante,-,385,800,0.48125
+garch,0,dir_h1,Tensegrity,boosting,398,800,0.4975
+garch,0,dir_h1,2 ultimos passos,logistica,385,800,0.48125
+garch,0,dir_h1,Classicas,logistica,407,800,0.50875
+garch,0,dir_h1,Tensegrity + Classicas,boosting,400,800,0.5
+garch,0,dir_h10,Chute constante,-,413,800,0.51625
+garch,0,dir_h10,Tensegrity,logistica,422,800,0.5275
+garch,0,dir_h10,2 ultimos passos,logistica,413,800,0.51625
+garch,0,dir_h10,Classicas,boosting,389,800,0.48625
+garch,0,dir_h10,Tensegrity + Classicas,boosting,406,800,0.5075
+garch,0,vol_h10,Chute constante,-,384,800,0.48
+garch,0,vol_h10,Tensegrity,logistica,407,800,0.50875
+garch,0,vol_h10,2 ultimos passos,logistica,397,800,0.49625
+garch,0,vol_h10,Classicas,boosting,389,800,0.48625
+garch,0,vol_h10,Tensegrity + Classicas,boosting,409,800,0.51125
+garch,1,dir_h1,Chute constante,-,402,800,0.5025
+garch,1,dir_h1,Tensegrity,logistica,424,800,0.53
+garch,1,dir_h1,2 ultimos passos,boosting,422,800,0.5275
+garch,1,dir_h1,Classicas,boosting,416,800,0.52
+garch,1,dir_h1,Tensegrity + Classicas,boosting,402,800,0.5025
+garch,1,dir_h10,Chute constante,-,418,800,0.5225
+garch,1,dir_h10,Tensegrity,boosting,389,800,0.48625
+garch,1,dir_h10,2 ultimos passos,boosting,384,800,0.48
+garch,1,dir_h10,Classicas,logistica,403,800,0.50375
+garch,1,dir_h10,Tensegrity + Classicas,boosting,383,800,0.47875
+garch,1,vol_h10,Chute constante,-,394,800,0.4925
+garch,1,vol_h10,Tensegrity,logistica,424,800,0.53
+garch,1,vol_h10,2 ultimos passos,logistica,392,800,0.49
+garch,1,vol_h10,Classicas,logistica,395,800,0.49375
+garch,1,vol_h10,Tensegrity + Classicas,logistica,403,800,0.50375
+garch,2,dir_h1,Chute constante,-,396,800,0.495
+garch,2,dir_h1,Tensegrity,logistica,430,800,0.5375
+garch,2,dir_h1,2 ultimos passos,logistica,403,800,0.50375
+garch,2,dir_h1,Classicas,boosting,411,800,0.51375
+garch,2,dir_h1,Tensegrity + Classicas,boosting,402,800,0.5025
+garch,2,dir_h10,Chute constante,-,375,800,0.46875
+garch,2,dir_h10,Tensegrity,boosting,418,800,0.5225
+garch,2,dir_h10,2 ultimos passos,logistica,395,800,0.49375
+garch,2,dir_h10,Classicas,boosting,387,800,0.48375
+garch,2,dir_h10,Tensegrity + Classicas,logistica,416,800,0.52
+garch,2,vol_h10,Chute constante,-,380,800,0.475
+garch,2,vol_h10,Tensegrity,logistica,402,800,0.5025
+garch,2,vol_h10,2 ultimos passos,boosting,383,800,0.47875
+garch,2,vol_h10,Classicas,logistica,402,800,0.5025
+garch,2,vol_h10,Tensegrity + Classicas,logistica,415,800,0.51875
+garch,3,dir_h1,Chute constante,-,400,800,0.5
+garch,3,dir_h1,Tensegrity,boosting,378,800,0.4725
+garch,3,dir_h1,2 ultimos passos,logistica,382,800,0.4775
+garch,3,dir_h1,Classicas,logistica,400,800,0.5
+garch,3,dir_h1,Tensegrity + Classicas,boosting,412,800,0.515
+garch,3,dir_h10,Chute constante,-,389,800,0.48625
+garch,3,dir_h10,Tensegrity,boosting,406,800,0.5075
+garch,3,dir_h10,2 ultimos passos,logistica,398,800,0.4975
+garch,3,dir_h10,Classicas,boosting,404,800,0.505
+garch,3,dir_h10,Tensegrity + Classicas,boosting,393,800,0.49125
+garch,3,vol_h10,Chute constante,-,410,800,0.5125
+garch,3,vol_h10,Tensegrity,boosting,392,800,0.49
+garch,3,vol_h10,2 ultimos passos,logistica,427,800,0.53375
+garch,3,vol_h10,Classicas,logistica,423,800,0.52875
+garch,3,vol_h10,Tensegrity + Classicas,logistica,430,800,0.5375
+garch,4,dir_h1,Chute constante,-,403,800,0.50375
+garch,4,dir_h1,Tensegrity,boosting,416,800,0.52
+garch,4,dir_h1,2 ultimos passos,boosting,408,800,0.51
+garch,4,dir_h1,Classicas,boosting,403,800,0.50375
+garch,4,dir_h1,Tensegrity + Classicas,logistica,393,800,0.49125
+garch,4,dir_h10,Chute constante,-,380,800,0.475
+garch,4,dir_h10,Tensegrity,boosting,391,800,0.48875
+garch,4,dir_h10,2 ultimos passos,logistica,392,800,0.49
+garch,4,dir_h10,Classicas,boosting,400,800,0.5
+garch,4,dir_h10,Tensegrity + Classicas,logistica,409,800,0.51125
+garch,4,vol_h10,Chute constante,-,398,800,0.4975
+garch,4,vol_h10,Tensegrity,logistica,409,800,0.51125
+garch,4,vol_h10,2 ultimos passos,boosting,390,800,0.4875
+garch,4,vol_h10,Classicas,logistica,442,800,0.5525
+garch,4,vol_h10,Tensegrity + Classicas,boosting,427,800,0.53375
+consolidacao_rompimento,0,dir_h1,Chute constante,-,390,800,0.4875
+consolidacao_rompimento,0,dir_h1,Tensegrity,boosting,396,800,0.495
+consolidacao_rompimento,0,dir_h1,2 ultimos passos,logistica,418,800,0.5225
+consolidacao_rompimento,0,dir_h1,Classicas,logistica,445,800,0.55625
+consolidacao_rompimento,0,dir_h1,Tensegrity + Classicas,boosting,461,800,0.57625
+consolidacao_rompimento,0,dir_h10,Chute constante,-,394,800,0.4925
+consolidacao_rompimento,0,dir_h10,Tensegrity,logistica,451,800,0.56375
+consolidacao_rompimento,0,dir_h10,2 ultimos passos,logistica,419,800,0.52375
+consolidacao_rompimento,0,dir_h10,Classicas,boosting,560,800,0.7
+consolidacao_rompimento,0,dir_h10,Tensegrity + Classicas,boosting,572,800,0.715
+consolidacao_rompimento,0,vol_h10,Chute constante,-,368,800,0.46
+consolidacao_rompimento,0,vol_h10,Tensegrity,logistica,484,800,0.605
+consolidacao_rompimento,0,vol_h10,2 ultimos passos,boosting,443,800,0.55375
+consolidacao_rompimento,0,vol_h10,Classicas,boosting,541,800,0.67625
+consolidacao_rompimento,0,vol_h10,Tensegrity + Classicas,boosting,563,800,0.70375
+consolidacao_rompimento,1,dir_h1,Chute constante,-,378,800,0.4725
+consolidacao_rompimento,1,dir_h1,Tensegrity,logistica,425,800,0.53125
+consolidacao_rompimento,1,dir_h1,2 ultimos passos,logistica,418,800,0.5225
+consolidacao_rompimento,1,dir_h1,Classicas,logistica,477,800,0.59625
+consolidacao_rompimento,1,dir_h1,Tensegrity + Classicas,logistica,465,800,0.58125
+consolidacao_rompimento,1,dir_h10,Chute constante,-,332,800,0.415
+consolidacao_rompimento,1,dir_h10,Tensegrity,logistica,436,800,0.545
+consolidacao_rompimento,1,dir_h10,2 ultimos passos,logistica,438,800,0.5475
+consolidacao_rompimento,1,dir_h10,Classicas,boosting,582,800,0.7275
+consolidacao_rompimento,1,dir_h10,Tensegrity + Classicas,boosting,577,800,0.72125
+consolidacao_rompimento,1,vol_h10,Chute constante,-,397,800,0.49625
+consolidacao_rompimento,1,vol_h10,Tensegrity,logistica,451,800,0.56375
+consolidacao_rompimento,1,vol_h10,2 ultimos passos,boosting,438,800,0.5475
+consolidacao_rompimento,1,vol_h10,Classicas,boosting,590,800,0.7375
+consolidacao_rompimento,1,vol_h10,Tensegrity + Classicas,boosting,593,800,0.74125
+consolidacao_rompimento,2,dir_h1,Chute constante,-,392,800,0.49
+consolidacao_rompimento,2,dir_h1,Tensegrity,logistica,431,800,0.53875
+consolidacao_rompimento,2,dir_h1,2 ultimos passos,logistica,437,800,0.54625
+consolidacao_rompimento,2,dir_h1,Classicas,boosting,443,800,0.55375
+consolidacao_rompimento,2,dir_h1,Tensegrity + Classicas,boosting,429,800,0.53625
+consolidacao_rompimento,2,dir_h10,Chute constante,-,376,800,0.47
+consolidacao_rompimento,2,dir_h10,Tensegrity,logistica,434,800,0.5425
+consolidacao_rompimento,2,dir_h10,2 ultimos passos,logistica,455,800,0.56875
+consolidacao_rompimento,2,dir_h10,Classicas,boosting,587,800,0.73375
+consolidacao_rompimento,2,dir_h10,Tensegrity + Classicas,boosting,590,800,0.7375
+consolidacao_rompimento,2,vol_h10,Chute constante,-,461,800,0.57625
+consolidacao_rompimento,2,vol_h10,Tensegrity,logistica,431,800,0.53875
+consolidacao_rompimento,2,vol_h10,2 ultimos passos,logistica,400,800,0.5
+consolidacao_rompimento,2,vol_h10,Classicas,boosting,568,800,0.71
+consolidacao_rompimento,2,vol_h10,Tensegrity + Classicas,boosting,571,800,0.71375
+consolidacao_rompimento,3,dir_h1,Chute constante,-,381,800,0.47625
+consolidacao_rompimento,3,dir_h1,Tensegrity,logistica,433,800,0.54125
+consolidacao_rompimento,3,dir_h1,2 ultimos passos,logistica,421,800,0.52625
+consolidacao_rompimento,3,dir_h1,Classicas,logistica,459,800,0.57375
+consolidacao_rompimento,3,dir_h1,Tensegrity + Classicas,logistica,462,800,0.5775
+consolidacao_rompimento,3,dir_h10,Chute constante,-,422,800,0.5275
+consolidacao_rompimento,3,dir_h10,Tensegrity,boosting,425,800,0.53125
+consolidacao_rompimento,3,dir_h10,2 ultimos passos,logistica,469,800,0.58625
+consolidacao_rompimento,3,dir_h10,Classicas,boosting,593,800,0.74125
+consolidacao_rompimento,3,dir_h10,Tensegrity + Classicas,boosting,580,800,0.725
+consolidacao_rompimento,3,vol_h10,Chute constante,-,428,800,0.535
+consolidacao_rompimento,3,vol_h10,Tensegrity,logistica,454,800,0.5675
+consolidacao_rompimento,3,vol_h10,2 ultimos passos,logistica,419,800,0.52375
+consolidacao_rompimento,3,vol_h10,Classicas,boosting,563,800,0.70375
+consolidacao_rompimento,3,vol_h10,Tensegrity + Classicas,boosting,573,800,0.71625
+consolidacao_rompimento,4,dir_h1,Chute constante,-,389,800,0.48625
+consolidacao_rompimento,4,dir_h1,Tensegrity,logistica,417,800,0.52125
+consolidacao_rompimento,4,dir_h1,2 ultimos passos,logistica,417,800,0.52125
+consolidacao_rompimento,4,dir_h1,Classicas,logistica,432,800,0.54
+consolidacao_rompimento,4,dir_h1,Tensegrity + Classicas,logistica,432,800,0.54
+consolidacao_rompimento,4,dir_h10,Chute constante,-,381,800,0.47625
+consolidacao_rompimento,4,dir_h10,Tensegrity,logistica,424,800,0.53
+consolidacao_rompimento,4,dir_h10,2 ultimos passos,logistica,445,800,0.55625
+consolidacao_rompimento,4,dir_h10,Classicas,boosting,568,800,0.71
+consolidacao_rompimento,4,dir_h10,Tensegrity + Classicas,boosting,564,800,0.705
+consolidacao_rompimento,4,vol_h10,Chute constante,-,381,800,0.47625
+consolidacao_rompimento,4,vol_h10,Tensegrity,logistica,478,800,0.5975
+consolidacao_rompimento,4,vol_h10,2 ultimos passos,boosting,406,800,0.5075
+consolidacao_rompimento,4,vol_h10,Classicas,boosting,579,800,0.72375
+consolidacao_rompimento,4,vol_h10,Tensegrity + Classicas,boosting,559,800,0.69875
+tempo_irregular,0,dir_h1,Chute constante,-,396,800,0.495
+tempo_irregular,0,dir_h1,Tensegrity,boosting,454,800,0.5675
+tempo_irregular,0,dir_h1,2 ultimos passos,logistica,454,800,0.5675
+tempo_irregular,0,dir_h1,Classicas,boosting,431,800,0.53875
+tempo_irregular,0,dir_h1,Tensegrity + Classicas,boosting,439,800,0.54875
+tempo_irregular,0,dir_h10,Chute constante,-,401,800,0.50125
+tempo_irregular,0,dir_h10,Tensegrity,boosting,404,800,0.505
+tempo_irregular,0,dir_h10,2 ultimos passos,logistica,394,800,0.4925
+tempo_irregular,0,dir_h10,Classicas,logistica,402,800,0.5025
+tempo_irregular,0,dir_h10,Tensegrity + Classicas,logistica,410,800,0.5125
+tempo_irregular,0,vol_h10,Chute constante,-,391,800,0.48875
+tempo_irregular,0,vol_h10,Tensegrity,logistica,415,800,0.51875
+tempo_irregular,0,vol_h10,2 ultimos passos,logistica,431,800,0.53875
+tempo_irregular,0,vol_h10,Classicas,logistica,449,800,0.56125
+tempo_irregular,0,vol_h10,Tensegrity + Classicas,logistica,450,800,0.5625
+tempo_irregular,1,dir_h1,Chute constante,-,434,800,0.5425
+tempo_irregular,1,dir_h1,Tensegrity,boosting,440,800,0.55
+tempo_irregular,1,dir_h1,2 ultimos passos,logistica,458,800,0.5725
+tempo_irregular,1,dir_h1,Classicas,boosting,435,800,0.54375
+tempo_irregular,1,dir_h1,Tensegrity + Classicas,boosting,447,800,0.55875
+tempo_irregular,1,dir_h10,Chute constante,-,379,800,0.47375
+tempo_irregular,1,dir_h10,Tensegrity,logistica,444,800,0.555
+tempo_irregular,1,dir_h10,2 ultimos passos,logistica,449,800,0.56125
+tempo_irregular,1,dir_h10,Classicas,boosting,424,800,0.53
+tempo_irregular,1,dir_h10,Tensegrity + Classicas,boosting,451,800,0.56375
+tempo_irregular,1,vol_h10,Chute constante,-,414,800,0.5175
+tempo_irregular,1,vol_h10,Tensegrity,logistica,422,800,0.5275
+tempo_irregular,1,vol_h10,2 ultimos passos,boosting,430,800,0.5375
+tempo_irregular,1,vol_h10,Classicas,logistica,450,800,0.5625
+tempo_irregular,1,vol_h10,Tensegrity + Classicas,logistica,460,800,0.575
+tempo_irregular,2,dir_h1,Chute constante,-,417,800,0.52125
+tempo_irregular,2,dir_h1,Tensegrity,boosting,430,800,0.5375
+tempo_irregular,2,dir_h1,2 ultimos passos,boosting,447,800,0.55875
+tempo_irregular,2,dir_h1,Classicas,logistica,453,800,0.56625
+tempo_irregular,2,dir_h1,Tensegrity + Classicas,logistica,461,800,0.57625
+tempo_irregular,2,dir_h10,Chute constante,-,391,800,0.48875
+tempo_irregular,2,dir_h10,Tensegrity,logistica,432,800,0.54
+tempo_irregular,2,dir_h10,2 ultimos passos,logistica,451,800,0.56375
+tempo_irregular,2,dir_h10,Classicas,logistica,482,800,0.6025
+tempo_irregular,2,dir_h10,Tensegrity + Classicas,logistica,489,800,0.61125
+tempo_irregular,2,vol_h10,Chute constante,-,395,800,0.49375
+tempo_irregular,2,vol_h10,Tensegrity,boosting,431,800,0.53875
+tempo_irregular,2,vol_h10,2 ultimos passos,boosting,412,800,0.515
+tempo_irregular,2,vol_h10,Classicas,boosting,447,800,0.55875
+tempo_irregular,2,vol_h10,Tensegrity + Classicas,boosting,448,800,0.56
+tempo_irregular,3,dir_h1,Chute constante,-,393,800,0.49125
+tempo_irregular,3,dir_h1,Tensegrity,boosting,417,800,0.52125
+tempo_irregular,3,dir_h1,2 ultimos passos,boosting,410,800,0.5125
+tempo_irregular,3,dir_h1,Classicas,logistica,451,800,0.56375
+tempo_irregular,3,dir_h1,Tensegrity + Classicas,logistica,455,800,0.56875
+tempo_irregular,3,dir_h10,Chute constante,-,390,800,0.4875
+tempo_irregular,3,dir_h10,Tensegrity,boosting,408,800,0.51
+tempo_irregular,3,dir_h10,2 ultimos passos,logistica,417,800,0.52125
+tempo_irregular,3,dir_h10,Classicas,logistica,412,800,0.515
+tempo_irregular,3,dir_h10,Tensegrity + Classicas,logistica,415,800,0.51875
+tempo_irregular,3,vol_h10,Chute constante,-,405,800,0.50625
+tempo_irregular,3,vol_h10,Tensegrity,boosting,415,800,0.51875
+tempo_irregular,3,vol_h10,2 ultimos passos,boosting,397,800,0.49625
+tempo_irregular,3,vol_h10,Classicas,logistica,423,800,0.52875
+tempo_irregular,3,vol_h10,Tensegrity + Classicas,boosting,411,800,0.51375
+tempo_irregular,4,dir_h1,Chute constante,-,388,800,0.485
+tempo_irregular,4,dir_h1,Tensegrity,boosting,411,800,0.51375
+tempo_irregular,4,dir_h1,2 ultimos passos,boosting,411,800,0.51375
+tempo_irregular,4,dir_h1,Classicas,boosting,436,800,0.545
+tempo_irregular,4,dir_h1,Tensegrity + Classicas,boosting,423,800,0.52875
+tempo_irregular,4,dir_h10,Chute constante,-,408,800,0.51
+tempo_irregular,4,dir_h10,Tensegrity,logistica,444,800,0.555
+tempo_irregular,4,dir_h10,2 ultimos passos,logistica,431,800,0.53875
+tempo_irregular,4,dir_h10,Classicas,logistica,428,800,0.535
+tempo_irregular,4,dir_h10,Tensegrity + Classicas,boosting,436,800,0.545
+tempo_irregular,4,vol_h10,Chute constante,-,409,800,0.51125
+tempo_irregular,4,vol_h10,Tensegrity,logistica,425,800,0.53125
+tempo_irregular,4,vol_h10,2 ultimos passos,logistica,428,800,0.535
+tempo_irregular,4,vol_h10,Classicas,logistica,434,800,0.5425
+tempo_irregular,4,vol_h10,Tensegrity + Classicas,logistica,430,800,0.5375

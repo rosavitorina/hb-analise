@@ -1,0 +1,16 @@
+ambiente,estado,fracao,vol_futura_rel
+real:AAPL_diario,consolidacao,0.0,
+real:AAPL_diario,estavel,0.006211180124223602,0.8119092651422911
+real:AAPL_diario,instavel,0.9937888198757764,1.0011755670928606
+real:BTCUSD_diario,consolidacao,0.0,
+real:BTCUSD_diario,estavel,0.0,
+real:BTCUSD_diario,instavel,1.0,1.0
+real:EURUSD_diario,consolidacao,0.0,
+real:EURUSD_diario,estavel,0.002070393374741201,1.3846406160131572
+real:EURUSD_diario,instavel,0.9979296066252588,0.9992019904232092
+real:MSFT_diario,consolidacao,0.0,
+real:MSFT_diario,estavel,0.0,
+real:MSFT_diario,instavel,1.0,1.0
+real:SPY_diario,consolidacao,0.0,
+real:SPY_diario,estavel,0.0,
+real:SPY_diario,instavel,1.0,1.0

@@ -1,0 +1,178 @@
+  random_walk semente 0: 3989 janelas
+  random_walk semente 1: 3989 janelas
+  random_walk semente 2: 3989 janelas
+  random_walk semente 3: 3989 janelas
+  random_walk semente 4: 3989 janelas
+  momentum_ar semente 0: 3989 janelas
+  momentum_ar semente 1: 3989 janelas
+  momentum_ar semente 2: 3989 janelas
+  momentum_ar semente 3: 3989 janelas
+  momentum_ar semente 4: 3989 janelas
+  reversao_ar semente 0: 3989 janelas
+  reversao_ar semente 1: 3989 janelas
+  reversao_ar semente 2: 3989 janelas
+  reversao_ar semente 3: 3989 janelas
+  reversao_ar semente 4: 3989 janelas
+  garch semente 0: 3989 janelas
+  garch semente 1: 3989 janelas
+  garch semente 2: 3989 janelas
+  garch semente 3: 3989 janelas
+  garch semente 4: 3989 janelas
+  consolidacao_rompimento semente 0: 3989 janelas
+  consolidacao_rompimento semente 1: 3989 janelas
+  consolidacao_rompimento semente 2: 3989 janelas
+  consolidacao_rompimento semente 3: 3989 janelas
+  consolidacao_rompimento semente 4: 3989 janelas
+  tempo_irregular semente 0: 3989 janelas
+  tempo_irregular semente 1: 3989 janelas
+  tempo_irregular semente 2: 3989 janelas
+  tempo_irregular semente 3: 3989 janelas
+  tempo_irregular semente 4: 3989 janelas
+
+random_walk / dir_h1  (n_teste=4000, chute 49.3%)
+   Tensegrity                50.4% [48.9%, 52.0%] dp 2.1%
+   2 ultimos passos          49.5% [47.9%, 51.0%] dp 0.9%
+   Classicas                 50.4% [48.9%, 51.9%] dp 1.3%
+   Tensegrity + Classicas    50.9% [49.4%, 52.4%] dp 1.8%  <- acima do chute
+
+random_walk / dir_h10  (n_teste=4000, chute 50.8%)
+   Tensegrity                49.1% [47.6%, 50.6%] dp 1.5%
+   2 ultimos passos          49.7% [48.2%, 51.2%] dp 0.6%
+   Classicas                 51.6% [50.1%, 53.2%] dp 2.7%
+   Tensegrity + Classicas    50.9% [49.3%, 52.4%] dp 1.8%
+
+random_walk / vol_h10  (n_teste=4000, chute 48.4%)
+   Tensegrity                50.1% [48.5%, 51.6%] dp 1.3%  <- acima do chute
+   2 ultimos passos          49.8% [48.3%, 51.4%] dp 1.7%
+   Classicas                 49.7% [48.2%, 51.3%] dp 1.5%
+   Tensegrity + Classicas    48.9% [47.4%, 50.5%] dp 1.3%
+
+momentum_ar / dir_h1  (n_teste=4000, chute 50.4%)
+   Tensegrity                54.3% [52.8%, 55.9%] dp 2.6%  <- acima do chute
+   2 ultimos passos          55.3% [53.8%, 56.9%] dp 2.1%  <- acima do chute
+   Classicas                 53.5% [52.0%, 55.1%] dp 3.7%  <- acima do chute
+   Tensegrity + Classicas    54.1% [52.5%, 55.6%] dp 2.7%  <- acima do chute
+
+momentum_ar / dir_h10  (n_teste=4000, chute 49.6%)
+   Tensegrity                50.3% [48.8%, 51.8%] dp 2.1%
+   2 ultimos passos          50.1% [48.6%, 51.6%] dp 1.4%
+   Classicas                 48.5% [46.9%, 50.0%] dp 1.9%
+   Tensegrity + Classicas    49.0% [47.4%, 50.5%] dp 1.5%
+
+momentum_ar / vol_h10  (n_teste=4000, chute 50.5%)
+   Tensegrity                49.4% [47.9%, 51.0%] dp 3.0%
+   2 ultimos passos          49.2% [47.7%, 50.8%] dp 1.7%
+   Classicas                 49.6% [48.1%, 51.2%] dp 1.9%
+   Tensegrity + Classicas    50.3% [48.8%, 51.9%] dp 1.2%
+
+reversao_ar / dir_h1  (n_teste=4000, chute 49.8%)
+   Tensegrity                55.0% [53.5%, 56.5%] dp 1.3%  <- acima do chute
+   2 ultimos passos          54.9% [53.4%, 56.4%] dp 1.5%  <- acima do chute
+   Classicas                 55.4% [53.9%, 57.0%] dp 2.0%  <- acima do chute
+   Tensegrity + Classicas    54.6% [53.1%, 56.2%] dp 0.9%  <- acima do chute
+
+reversao_ar / dir_h10  (n_teste=4000, chute 51.2%)
+   Tensegrity                50.8% [49.2%, 52.3%] dp 2.1%
+   2 ultimos passos          50.6% [49.1%, 52.2%] dp 2.1%
+   Classicas                 50.1% [48.6%, 51.7%] dp 1.1%
+   Tensegrity + Classicas    49.5% [48.0%, 51.1%] dp 1.4%
+
+reversao_ar / vol_h10  (n_teste=4000, chute 50.4%)
+   Tensegrity                49.8% [48.3%, 51.4%] dp 1.2%
+   2 ultimos passos          50.0% [48.5%, 51.6%] dp 1.3%
+   Classicas                 51.6% [50.1%, 53.1%] dp 0.7%
+   Tensegrity + Classicas    50.6% [49.0%, 52.1%] dp 1.4%
+
+garch / dir_h1  (n_teste=4000, chute 49.6%)
+   Tensegrity                51.1% [49.6%, 52.7%] dp 2.6%
+   2 ultimos passos          50.0% [48.5%, 51.5%] dp 2.1%
+   Classicas                 50.9% [49.4%, 52.5%] dp 0.8%
+   Tensegrity + Classicas    50.2% [48.7%, 51.8%] dp 0.8%
+
+garch / dir_h10  (n_teste=4000, chute 49.4%)
+   Tensegrity                50.6% [49.1%, 52.2%] dp 1.9%
+   2 ultimos passos          49.5% [48.0%, 51.1%] dp 1.3%
+   Classicas                 49.6% [48.0%, 51.1%] dp 1.0%
+   Tensegrity + Classicas    50.2% [48.6%, 51.7%] dp 1.7%
+
+garch / vol_h10  (n_teste=4000, chute 49.1%)
+   Tensegrity                50.8% [49.3%, 52.4%] dp 1.5%  <- acima do chute
+   2 ultimos passos          49.7% [48.2%, 51.3%] dp 2.1%
+   Classicas                 51.3% [49.7%, 52.8%] dp 2.7%  <- acima do chute
+   Tensegrity + Classicas    52.1% [50.6%, 53.6%] dp 1.4%  <- acima do chute
+
+consolidacao_rompimento / dir_h1  (n_teste=4000, chute 48.2%)
+   Tensegrity                52.5% [51.0%, 54.1%] dp 1.9%  <- acima do chute
+   2 ultimos passos          52.8% [51.2%, 54.3%] dp 1.1%  <- acima do chute
+   Classicas                 56.4% [54.9%, 57.9%] dp 2.2%  <- acima do chute
+   Tensegrity + Classicas    56.2% [54.7%, 57.8%] dp 2.2%  <- acima do chute
+
+consolidacao_rompimento / dir_h10  (n_teste=4000, chute 47.6%)
+   Tensegrity                54.2% [52.7%, 55.8%] dp 1.4%  <- acima do chute
+   2 ultimos passos          55.6% [54.1%, 57.2%] dp 2.3%  <- acima do chute
+   Classicas                 72.2% [70.8%, 73.6%] dp 1.7%  <- acima do chute
+   Tensegrity + Classicas    72.1% [70.7%, 73.4%] dp 1.2%  <- acima do chute
+
+consolidacao_rompimento / vol_h10  (n_teste=4000, chute 50.9%)
+   Tensegrity                57.5% [55.9%, 59.0%] dp 2.7%  <- acima do chute
+   2 ultimos passos          52.6% [51.1%, 54.2%] dp 2.4%  <- acima do chute
+   Classicas                 71.0% [69.6%, 72.4%] dp 2.3%  <- acima do chute
+   Tensegrity + Classicas    71.5% [70.1%, 72.9%] dp 1.6%  <- acima do chute
+
+tempo_irregular / dir_h1  (n_teste=4000, chute 50.7%)
+   Tensegrity                53.8% [52.3%, 55.3%] dp 2.2%  <- acima do chute
+   2 ultimos passos          54.5% [53.0%, 56.0%] dp 3.0%  <- acima do chute
+   Classicas                 55.1% [53.6%, 56.7%] dp 1.3%  <- acima do chute
+   Tensegrity + Classicas    55.6% [54.1%, 57.2%] dp 1.9%  <- acima do chute
+
+tempo_irregular / dir_h10  (n_teste=4000, chute 49.2%)
+   Tensegrity                53.3% [51.8%, 54.8%] dp 2.4%  <- acima do chute
+   2 ultimos passos          53.5% [52.0%, 55.1%] dp 3.0%  <- acima do chute
+   Classicas                 53.7% [52.2%, 55.2%] dp 3.9%  <- acima do chute
+   Tensegrity + Classicas    55.0% [53.5%, 56.6%] dp 4.0%  <- acima do chute
+
+tempo_irregular / vol_h10  (n_teste=4000, chute 50.3%)
+   Tensegrity                52.7% [51.2%, 54.2%] dp 0.9%  <- acima do chute
+   2 ultimos passos          52.4% [50.9%, 54.0%] dp 1.9%  <- acima do chute
+   Classicas                 55.1% [53.5%, 56.6%] dp 1.5%  <- acima do chute
+   Tensegrity + Classicas    55.0% [53.4%, 56.5%] dp 2.4%  <- acima do chute
+
+Estados (semente 0):
+               ambiente       estado   fracao  vol_futura_rel
+            random_walk consolidacao 0.000000             NaN
+            random_walk      estavel 0.000000             NaN
+            random_walk     instavel 1.000000        1.000000
+            momentum_ar consolidacao 0.000000             NaN
+            momentum_ar      estavel 0.000000             NaN
+            momentum_ar     instavel 1.000000        1.000000
+            reversao_ar consolidacao 0.000000             NaN
+            reversao_ar      estavel 0.000000             NaN
+            reversao_ar     instavel 1.000000        1.000000
+                  garch consolidacao 0.000000             NaN
+                  garch      estavel 0.000000             NaN
+                  garch     instavel 1.000000        1.000000
+consolidacao_rompimento consolidacao 0.000000             NaN
+consolidacao_rompimento      estavel 0.000000             NaN
+consolidacao_rompimento     instavel 1.000000        1.000000
+        tempo_irregular consolidacao 0.000000             NaN
+        tempo_irregular      estavel 0.034344        1.077960
+        tempo_irregular     instavel 0.965656        0.997227
+
+Diferenca maxima entre q do motor e q so com 2 passos:
+               ambiente    dif_max_q
+            random_walk 1.005085e-12
+            momentum_ar 6.767920e-13
+            reversao_ar 6.021850e-13
+                  garch 3.741896e-12
+consolidacao_rompimento 1.817391e-11
+        tempo_irregular 1.884937e-12
+
+Volatilidade futura relativa por quintil de q (semente 0):
+quintil_q                   1     2     3     4     5
+ambiente                                             
+consolidacao_rompimento  1.11  0.99  0.94  0.90  1.07
+garch                    0.99  0.99  1.01  0.99  1.02
+momentum_ar              0.99  1.04  1.02  0.98  0.96
+random_walk              0.96  0.98  1.02  0.99  1.04
+reversao_ar              0.98  1.01  1.04  0.98  1.00
+tempo_irregular          1.02  0.97  1.03  0.97  1.01
