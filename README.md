@@ -75,3 +75,13 @@ Resultados em `resultados/validacao_q.txt` e `resultados/validacao_q_*.csv`.
 - Comparar clássicas × Tensegrity no alvo de volatilidade do ambiente de
   rompimento.
 - Correção para comparações múltiplas.
+
+## Treino XGBoost no EUR/USD tick a tick (`treino_xgb.py`)
+
+Alvos de direção e volatilidade e treino XGBoost sobre 1,28 milhão de cotações
+reais, comparando Tensegrity, 2 últimos passos e indicadores clássicos.
+Relatório em [`relatorio_xgb.md`](relatorio_xgb.md).
+
+```
+venv\Scripts\python treino_xgb.py C:\Users\PC\projetos\hb\hb_connector
+```

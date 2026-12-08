@@ -2,3 +2,5 @@
 venv/
 __pycache__/
 *.pyc
+dados_reais/eurusd_tick_tensegrity_*.npy
+resultados/xgb/modelos/
